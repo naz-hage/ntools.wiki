@@ -1,7 +1,3 @@
-Sure, here's a template for a wiki page based on your README:
-
----
-
 # Welcome to the NTools Wiki
 
 ## Overview
@@ -13,6 +9,16 @@ This wiki provides detailed information about the NTools, a collection of softwa
 ### Nbackup
 
 [Nbackup](./Nbackup/README.md) is a tool that uses `robocopy` to backup a list of files and folders from a source to a destination. It is designed to be reliable and efficient, ensuring that your data is safe.
+
+Nbackup command line options:
+
+```cmd
+ Nbackup.exe [-i value] [-n value] [-performbackup value]
+
+      - `i`       : input backup file which specifies source, destination and backup options. See [backup.json](./nBackup/Data/backup.json) for a sample input backup json file. (string, default=)
+      - `v`       : Verbose Values: true | false.  Default is false (true or false, default=False)
+      - `performbackup` : Values: true | false.  false displays options and does not perform backup (default=True)
+```
 
 ### Nbuild (Nb)
 
@@ -83,3 +89,7 @@ Once installation is complete, you can use the NTools from the command line. Ope
 ## Feedback
 
 Don't hesitate to write an [issue](https://github.com/naz-hage/ntools/issues) if you have any questions or suggestions. We appreciate your feedback and are constantly working to improve NTools.
+
+## Additional Resources
+
+- [#file:README.md](#file:README.md-context)
